@@ -13,15 +13,15 @@ A customer is subscribed to a Pro plan costing $25 per month. They receive an in
 
 ## Support Investigation
 
-Before responding, the support specialist should:
+Before responding, I will do the following:
 
-- Review the customer's invoice and billing breakdown.
-- Identify the source of the additional $18.
-- Check whether the charges relate to plan fees, usage or additional services.
-- Confirm that the charges are accurate before explaining them.
-- Review the relevant billing policy if the customer requests a refund.
+- Reviewed the customer's invoice and billing breakdown.
+- Identified the source of the additional $18.
+- Checked whether the charges relate to plan fees, usage or additional services.
+- Confirmed that the charges are accurate before explaining them.
+- Reviewed the relevant billing policy if the customer requests a refund.
 
-## Customer Response
+## My Support Response
 
 I understand why you feel that way. However, after reviewing your account, I can see that there has been an increase in usage, which contributed to the additional charges. I can walk you through the detailed usage so you can better understand where the additional charges came from.
 
@@ -50,7 +50,7 @@ After being informed that increased usage contributed to their additional charge
 
 "I understand what you're saying, but I barely used the platform this month. I don't think I should be paying these extra charges. I want a refund."
 
-## Customer Response
+## My Support Response
 
 I understand your concern, especially since you believe your usage was low. I'll take another look at your usage breakdown to make sure the additional charges are accurate. I'll also review our billing policy to confirm what options are available regarding your refund request. I'll update you on my findings and the next steps.
 
