@@ -15,11 +15,11 @@ A customer is subscribed to a Pro plan costing $25 per month. They receive an in
 
 Before responding, I will do the following:
 
-- Reviewed the customer's invoice and billing breakdown.
-- Identified the source of the additional $18.
-- Checked whether the charges relate to plan fees, usage or additional services.
-- Confirmed that the charges are accurate before explaining them.
-- Reviewed the relevant billing policy if the customer requests a refund.
+- Review the customer's invoice and billing breakdown.
+- Identify the source of the additional $18.
+- Check whether the charges relate to plan fees, usage or additional services.
+- Confirm that the charges are accurate before explaining them.
+- Review the relevant billing policy if the customer requests a refund.
 
 ## My Support Response
 
