@@ -36,3 +36,29 @@ I understand why you feel that way. However, after reviewing your account, I can
 ## Disclaimer
 
 This is a simulated scenario created for learning and my portfolio demonstration. It does not represent an actual customer interaction.
+
+---
+
+# Case Study 2: Disputed Usage Charges and Refund Request
+
+**Category:** Billing Support
+**Type:** Simulated Customer Support Scenario
+
+## Customer Scenario
+
+After being informed that increased usage contributed to their additional charges, the customer responds:
+
+"I understand what you're saying, but I barely used the platform this month. I don't think I should be paying these extra charges. I want a refund."
+
+## Customer Response
+
+I understand your concern, especially since you believe your usage was low. I'll take another look at your usage breakdown to make sure the additional charges are accurate. I'll also review our billing policy to confirm what options are available regarding your refund request. I'll update you on my findings and the next steps.
+
+## Key Skills Demonstrated
+
+- Handling billing disputes
+- Customer empathy
+- Usage investigation
+- Refund policy awareness
+- Managing customer expectations
+
