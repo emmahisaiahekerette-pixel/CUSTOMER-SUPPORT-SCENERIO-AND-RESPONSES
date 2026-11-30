@@ -23,7 +23,7 @@ Before responding, the support specialist should:
 
 ## Customer Response
 
-To be completed after reviewing the billing details.
+I understand why you feel that way. However, after reviewing your account, I can see that there has been an increase in usage, which contributed to the additional charges. I can walk you through the detailed usage so you can better understand where the additional charges came from.
 
 ## Key Skills Demonstrated
 
