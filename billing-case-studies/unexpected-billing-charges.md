@@ -1,0 +1,38 @@
+# Case Study 1: Unexpected Billing Charges
+
+**Category:** Billing Support
+**Type:** Simulated Customer Support Scenario
+
+## Customer Scenario
+
+A customer is subscribed to a Pro plan costing $25 per month. They receive an invoice for $43 and contact support.
+
+**Customer message:**
+
+"Hi, I'm confused about my latest invoice. My Pro subscription is supposed to cost $25, but I've been charged $43. I wasn't expecting this extra charge. Can you explain why?"
+
+## Support Investigation
+
+Before responding, the support specialist should:
+
+- Review the customer's invoice and billing breakdown.
+- Identify the source of the additional $18.
+- Check whether the charges relate to plan fees, usage or additional services.
+- Confirm that the charges are accurate before explaining them.
+- Review the relevant billing policy if the customer requests a refund.
+
+## Customer Response
+
+To be completed after reviewing the billing details.
+
+## Key Skills Demonstrated
+
+- Billing enquiry handling
+- Attention to detail
+- Customer communication
+- Problem-solving
+- Policy awareness
+
+## Disclaimer
+
+This is a simulated scenario created for learning and my portfolio demonstration. It does not represent an actual customer interaction.
